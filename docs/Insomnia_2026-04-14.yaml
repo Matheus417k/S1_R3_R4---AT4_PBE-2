@@ -1,0 +1,426 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: My Collection
+meta:
+  id: wrk_010d372f3d6c4e7f99436d6c328fbf51
+  created: 1770137827067
+  modified: 1770137827067
+  description: ""
+collection:
+  - name: Versionamento
+    meta:
+      id: fld_4d9a53b63b3340819fd0e41b619cf0fe
+      created: 1770737708618
+      modified: 1770737708618
+      sortKey: -1770737708618
+      description: ""
+  - name: Upload de docs
+    meta:
+      id: fld_bb6e2d03e42c4bc6ac0f5d348b411d5d
+      created: 1771933075930
+      modified: 1774964994701
+      sortKey: -1771933075930
+      description: ""
+  - name: Cadastrar categoria
+    meta:
+      id: fld_113d296f7ee04c8ca31b41f8f472cedc
+      created: 1772544809287
+      modified: 1772544809287
+      sortKey: -1772544809287
+      description: ""
+  - name: Produtos
+    meta:
+      id: fld_93bac42ec3d14abd934b22ee40c92eb7
+      created: 1773147103868
+      modified: 1773147103868
+      sortKey: -1773147103868
+      description: ""
+  - name: Teste_Aula_demo_02
+    meta:
+      id: fld_4157e270fb21458fa44f913fff5da619
+      created: 1774965023606
+      modified: 1774965023606
+      sortKey: -1774965023606
+      description: ""
+    children:
+      - url: localhost:8000/categorias
+        name: New Request
+        meta:
+          id: req_a7134826891e4af0bbc287d13bbb8d7c
+          created: 1774965026714
+          modified: 1774965582038
+          isPrivate: false
+          description: ""
+          sortKey: -1774965026714
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/categorias
+        name: New Request
+        meta:
+          id: req_3b20bb8320184a04b0fee0a3ed774cee
+          created: 1774965037110
+          modified: 1774975896177
+          isPrivate: false
+          description: ""
+          sortKey: -1774965037110
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "nome": "Carros",
+            	"descricao": null
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/categorias/2
+        name: New Request
+        meta:
+          id: req_34a408c1ba0a4253bda11882b52f2401
+          created: 1774965041094
+          modified: 1774965699690
+          isPrivate: false
+          description: ""
+          sortKey: -1774965041094
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "nome": "Vacas",
+            	"descricao": "leite fresco"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/categorias/1
+        name: New Request
+        meta:
+          id: req_ef3984a90acd401795107f98ffb39f6d
+          created: 1774965044801
+          modified: 1774965642619
+          isPrivate: false
+          description: ""
+          sortKey: -1774965044801
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/produtos
+        name: Produtos
+        meta:
+          id: req_4b95c99e8a9a45259fc2d9a1eb4116ae
+          created: 1774973623704
+          modified: 1774976285096
+          isPrivate: false
+          description: ""
+          sortKey: -1774973623704
+        method: POST
+        body:
+          mimeType: multipart/form-data
+          params:
+            - name: idCategoria
+              value: "2"
+              description: ""
+              disabled: false
+              multiline: false
+              type: text
+            - name: nome
+              value: lacta
+              description: ""
+              disabled: false
+            - name: valor
+              value: "15.00"
+              description: ""
+              disabled: false
+            - name: image
+              value: ""
+              description: ""
+              disabled: false
+              fileName: C:\Users\48226762855\Downloads\images (2).jpg
+              type: file
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/produtos
+        name: Produtos
+        meta:
+          id: req_4abc286f25bb4bafbac1e5ad60316313
+          created: 1774973637320
+          modified: 1774976041899
+          isPrivate: false
+          description: ""
+          sortKey: -1774973637320
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/produtos/2
+        name: Produtos
+        meta:
+          id: req_78e135eb81f948319f8a5308655dc8fe
+          created: 1774973649882
+          modified: 1774976410053
+          isPrivate: false
+          description: ""
+          sortKey: -1774973649882
+        method: PUT
+        body:
+          mimeType: multipart/form-data
+          params:
+            - name: idCategoria
+              value: "4"
+              description: ""
+              disabled: false
+            - name: nome
+              value: lancer
+              description: ""
+              disabled: false
+            - name: valor
+              value: "75.000"
+              description: ""
+              disabled: false
+            - name: image
+              value: ""
+              description: ""
+              disabled: false
+              fileName: C:\Users\48226762855\Downloads\images (2).jpg
+              type: file
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/produtos/1
+        name: Produtos
+        meta:
+          id: req_d39ce034b4894bdba5a2835ccfd42adc
+          created: 1774973663015
+          modified: 1774976150835
+          isPrivate: false
+          description: ""
+          sortKey: -1774973663015
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/Clientes
+        name: InserirCliente
+        meta:
+          id: req_5a45cd819ed04d31a3afb460b25e30c4
+          created: 1775580542021
+          modified: 1776182930252
+          isPrivate: false
+          description: ""
+          sortKey: -1775580542021
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "nome": "Picanha",
+              "cpf": "48226762855",
+              "telefone": "19999922",
+              "cep": "13170023",
+              "numero": 123,
+              "complemento": "Açõuge"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/Clientes
+        name: buscarCliente
+        meta:
+          id: req_f5557dd293294bc6becf7771f4a11ab8
+          created: 1775583655689
+          modified: 1776175476476
+          isPrivate: false
+          description: ""
+          sortKey: -1775583655689
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/Clientes/7
+        name: deletarCliente
+        meta:
+          id: req_4f1e4e56317443f8a5747baf1a9ae379
+          created: 1776172118831
+          modified: 1776183005487
+          isPrivate: false
+          description: ""
+          sortKey: -1776172118831
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/Clientes/18
+        name: atualizarCliente
+        meta:
+          id: req_0f80f2664de2459e971d8d43003b990e
+          created: 1776172132406
+          modified: 1776183159596
+          isPrivate: false
+          description: ""
+          sortKey: -1776172132406
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "nome": "Izaias bigodes",
+              "cpf": "48226762855",
+              "telefone": "234234567654",
+              "cep": "13087000",
+              "numero": "123",
+              "complemento": "Cabeleleiro"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_2ffa61eadc87bba181e1bb4dbf3ff511dc917507
+    created: 1770137827082
+    modified: 1770137827082
+environments:
+  name: Base Environment
+  meta:
+    id: env_2ffa61eadc87bba181e1bb4dbf3ff511dc917507
+    created: 1770137827073
+    modified: 1770137827073
+    isPrivate: false
